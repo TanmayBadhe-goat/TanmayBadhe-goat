@@ -28,7 +28,7 @@ Received a formal Letter of Recommendation from the company's co-founder.
 
 ---
 
-## Technical Areas
+## Technical Areas — Project Exposure
 
 | Domain | Technologies & Concepts |
 |---|---|
@@ -60,19 +60,19 @@ API-driven order extraction, database synchronization, payment reconciliation an
 
 Database-driven business operations dashboard for order management, shipment tracking, logistics coordination and historical data-based ETA estimation.
 
-*Industry projects are summarized here. Confidential business data and proprietary source code are not publicly shared.*
+*Industry projects are summarized here. This profile summarizes industry work at a high level without including confidential business data or proprietary implementation details.*
 
 ### Analytics & Applied AI Projects
 
 | Project | Focus |
 |---|---|
-| RiskLedger | Cyber risk quantification, Monte Carlo simulation and investment optimization |
-| [CHAKRA](https://github.com/TanmayBadhe-goat/chakra) | Probabilistic cyclone forecasting and predictive analytics |
+| [RiskLedger](https://github.com/TanmayBadhe-goat/risk-ledger/tree/main/riskledger) | Cyber risk quantification, Monte Carlo simulation and investment optimization |
+| [CHAKRA](https://github.com/TanmayBadhe-goat/chakra) | Probabilistic cyclone forecasting and predictive analytics; imagery evaluation has synthetic-data limitations |
 | [Smart Digital Twin](https://github.com/TanmayBadhe-goat/intel) | Industrial predictive maintenance and reduced-order modelling |
-| HireFair | Responsible AI, adversarial learning and statistical fairness evaluation |
-| Cloud VM Monitoring | Automated metrics collection and infrastructure dashboards |
-| KrishiMitra | Agricultural machine learning, IoT and generative AI |
-| PolicyLens | NLP-based legislative document analytics and summarization |
+| [HireFair](https://github.com/TanmayBadhe-goat/hirefairr) | Responsible AI, adversarial learning and statistical fairness evaluation; research prototype, not for hiring decisions |
+| [Cloud VM Monitoring](https://github.com/TanmayBadhe-goat/vm-machines) | Automated metrics collection and infrastructure dashboards |
+| [KrishiMitra](https://github.com/TanmayBadhe-goat/KrishiMitra) | Agricultural machine learning, IoT and generative AI |
+| [PolicyLens](https://github.com/TanmayBadhe-goat/Policylens) | NLP-based legislative document analytics and summarization |
 
 ---
 
